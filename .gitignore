@@ -1,0 +1,25 @@
+# Ignore Python venvs
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+
+# Ignore model/database auto-generated folders
+chroma_db/
+*.sqlite3
+
+# Ignore log and temp files
+*.log
+*.tmp
+
+# VSCode and local editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Mac and Windows junk
+Thumbs.db
+
+# Optional: ignore OS/system files
+*.bak

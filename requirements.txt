@@ -1,0 +1,26 @@
+# AmbedkarGPT Requirements
+# Python 3.8+ (Updated for Python 3.13 compatibility)
+
+# Core Framework - Updated versions
+langchain==0.3.13
+langchain-community==0.3.13
+
+# Vector Database
+chromadb==0.5.23
+
+# Embeddings
+sentence-transformers==3.3.1
+
+# LLM Integration
+langchain-ollama==0.2.0
+
+# Additional Dependencies
+numpy>=1.24.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Required for text processing
+tiktoken>=0.5.0
+
+# Optional but recommended
+colorama==0.4.6  # For colored terminal output
